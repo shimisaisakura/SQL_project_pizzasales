@@ -1,0 +1,92 @@
+﻿Row Labels,Sum of quantity,Sum of total_price,Sum of total_price2,,,,pizza_id,pizza_name,pizza_size,Max of unit_price
+The Brie Carre Pizza,490,11588.5,1.42%,,,,bbq_ckn_l,The Barbecue Chicken Pizza,L,20.75
+The Green Garden Pizza,997,13955.75,1.71%,,,,bbq_ckn_m,The Barbecue Chicken Pizza,M,16.75
+The Spinach Supreme Pizza,950,15277.75,1.87%,,,,bbq_ckn_s,The Barbecue Chicken Pizza,S,12.75
+The Mediterranean Pizza,934,15360.5,1.88%,,,,big_meat_s,The Big Meat Pizza,S,12
+The Spinach Pesto Pizza,970,15596,1.91%,,,,brie_carre_s,The Brie Carre Pizza,S,23.65
+The Calabrese Pizza,937,15934.25,1.95%,,,,calabrese_l,The Calabrese Pizza,L,20.25
+The Italian Vegetables Pizza,981,16019.25,1.96%,,,,calabrese_m,The Calabrese Pizza,M,16.25
+The Soppressata Pizza,961,16425.75,2.01%,,,,calabrese_s,The Calabrese Pizza,S,12.25
+The Chicken Pesto Pizza,973,16701.75,2.04%,,,,cali_ckn_l,The California Chicken Pizza,L,20.75
+The Chicken Alfredo Pizza,987,16900.25,2.07%,,,,cali_ckn_m,The California Chicken Pizza,M,16.75
+"The Pepperoni, Mushroom, and Peppers Pizza",1359,18834.5,2.30%,,,,cali_ckn_s,The California Chicken Pizza,S,12.75
+The Big Meat Pizza,1914,22968,2.81%,,,,ckn_alfredo_l,The Chicken Alfredo Pizza,L,20.75
+The Spinach and Feta Pizza,1446,23271.25,2.85%,,,,ckn_alfredo_m,The Chicken Alfredo Pizza,M,16.75
+The Napolitana Pizza,1464,24087,2.95%,,,,ckn_alfredo_s,The Chicken Alfredo Pizza,S,12.75
+The Prosciutto and Arugula Pizza,1457,24193.25,2.96%,,,,ckn_pesto_l,The Chicken Pesto Pizza,L,20.75
+The Vegetables + Vegetables Pizza,1526,24374.75,2.98%,,,,ckn_pesto_m,The Chicken Pesto Pizza,M,16.75
+The Italian Capocollo Pizza,1438,25094,3.07%,,,,ckn_pesto_s,The Chicken Pesto Pizza,S,12.75
+The Pepper Salami Pizza,1446,25529,3.12%,,,,classic_dlx_l,The Classic Deluxe Pizza,L,20.5
+The Five Cheese Pizza,1409,26066.5,3.19%,,,,classic_dlx_m,The Classic Deluxe Pizza,M,16
+The Mexicana Pizza,1484,26780.75,3.27%,,,,classic_dlx_s,The Classic Deluxe Pizza,S,12
+The Greek Pizza,1420,28454.1,3.48%,,,,five_cheese_l,The Five Cheese Pizza,L,18.5
+The Pepperoni Pizza,2418,30161.75,3.69%,,,,four_cheese_l,The Four Cheese Pizza,L,17.95
+The Sicilian Pizza,1938,30940.5,3.78%,,,,four_cheese_m,The Four Cheese Pizza,M,14.75
+The Four Cheese Pizza,1902,32265.7,3.95%,,,,green_garden_l,The Green Garden Pizza,L,20.25
+The Hawaiian Pizza,2422,32273.25,3.95%,,,,green_garden_m,The Green Garden Pizza,M,16
+The Italian Supreme Pizza,1884,33476.75,4.09%,,,,green_garden_s,The Green Garden Pizza,S,12
+The Southwest Chicken Pizza,1917,34705.75,4.24%,,,,hawaiian_l,The Hawaiian Pizza,L,16.5
+The Spicy Italian Pizza,1924,34831.25,4.26%,,,,hawaiian_m,The Hawaiian Pizza,M,13.25
+The Classic Deluxe Pizza,2453,38180.5,4.67%,,,,hawaiian_s,The Hawaiian Pizza,S,10.5
+The California Chicken Pizza,2370,41409.5,5.06%,,,,ital_cpcllo_l,The Italian Capocollo Pizza,L,20.5
+The Barbecue Chicken Pizza,2432,42768,5.23%,,,,ital_cpcllo_m,The Italian Capocollo Pizza,M,16
+The Thai Chicken Pizza,2371,43434.25,5.31%,,,,ital_cpcllo_s,The Italian Capocollo Pizza,S,12
+Grand Total,49574,817860.05,100.00%,,,,ital_supr_l,The Italian Supreme Pizza,L,20.75
+,,,,,,,ital_supr_m,The Italian Supreme Pizza,M,16.5
+,,,,,,,ital_supr_s,The Italian Supreme Pizza,S,12.5
+,,,,,,,ital_veggie_l,The Italian Vegetables Pizza,L,21
+,,,,,,,ital_veggie_m,The Italian Vegetables Pizza,M,16.75
+,,,,,,,ital_veggie_s,The Italian Vegetables Pizza,S,12.75
+,,,,,,,mediterraneo_l,The Mediterranean Pizza,L,20.25
+,,,,,,,mediterraneo_m,The Mediterranean Pizza,M,16
+,,,,,,,mediterraneo_s,The Mediterranean Pizza,S,12
+,,,,,,,mexicana_l,The Mexicana Pizza,L,20.25
+,,,,,,,mexicana_m,The Mexicana Pizza,M,16
+,,,,,,,mexicana_s,The Mexicana Pizza,S,12
+,,,,,,,napolitana_l,The Napolitana Pizza,L,20.5
+,,,,,,,napolitana_m,The Napolitana Pizza,M,16
+,,,,,,,napolitana_s,The Napolitana Pizza,S,12
+,,,,,,,pep_msh_pep_l,"The Pepperoni, Mushroom, and Peppers Pizza",L,17.5
+,,,,,,,pep_msh_pep_m,"The Pepperoni, Mushroom, and Peppers Pizza",M,14.5
+,,,,,,,pep_msh_pep_s,"The Pepperoni, Mushroom, and Peppers Pizza",S,11
+,,,,,,,pepperoni_l,The Pepperoni Pizza,L,15.25
+,,,,,,,pepperoni_m,The Pepperoni Pizza,M,12.5
+,,,,,,,pepperoni_s,The Pepperoni Pizza,S,9.75
+,,,,,,,peppr_salami_l,The Pepper Salami Pizza,L,20.75
+,,,,,,,peppr_salami_m,The Pepper Salami Pizza,M,16.5
+,,,,,,,peppr_salami_s,The Pepper Salami Pizza,S,12.5
+,,,,,,,prsc_argla_l,The Prosciutto and Arugula Pizza,L,20.75
+,,,,,,,prsc_argla_m,The Prosciutto and Arugula Pizza,M,16.5
+,,,,,,,prsc_argla_s,The Prosciutto and Arugula Pizza,S,12.5
+,,,,,,,sicilian_l,The Sicilian Pizza,L,20.25
+,,,,,,,sicilian_m,The Sicilian Pizza,M,16.25
+,,,,,,,sicilian_s,The Sicilian Pizza,S,12.25
+,,,,,,,soppressata_l,The Soppressata Pizza,L,20.75
+,,,,,,,soppressata_m,The Soppressata Pizza,M,16.5
+,,,,,,,soppressata_s,The Soppressata Pizza,S,12.5
+,,,,,,,southw_ckn_l,The Southwest Chicken Pizza,L,20.75
+,,,,,,,southw_ckn_m,The Southwest Chicken Pizza,M,16.75
+,,,,,,,southw_ckn_s,The Southwest Chicken Pizza,S,12.75
+,,,,,,,spicy_ital_l,The Spicy Italian Pizza,L,20.75
+,,,,,,,spicy_ital_m,The Spicy Italian Pizza,M,16.5
+,,,,,,,spicy_ital_s,The Spicy Italian Pizza,S,12.5
+,,,,,,,spin_pesto_l,The Spinach Pesto Pizza,L,20.75
+,,,,,,,spin_pesto_m,The Spinach Pesto Pizza,M,16.5
+,,,,,,,spin_pesto_s,The Spinach Pesto Pizza,S,12.5
+,,,,,,,spinach_fet_l,The Spinach and Feta Pizza,L,20.25
+,,,,,,,spinach_fet_m,The Spinach and Feta Pizza,M,16
+,,,,,,,spinach_fet_s,The Spinach and Feta Pizza,S,12
+,,,,,,,spinach_supr_l,The Spinach Supreme Pizza,L,20.75
+,,,,,,,spinach_supr_m,The Spinach Supreme Pizza,M,16.5
+,,,,,,,spinach_supr_s,The Spinach Supreme Pizza,S,12.5
+,,,,,,,thai_ckn_l,The Thai Chicken Pizza,L,20.75
+,,,,,,,thai_ckn_m,The Thai Chicken Pizza,M,16.75
+,,,,,,,thai_ckn_s,The Thai Chicken Pizza,S,12.75
+,,,,,,,the_greek_l,The Greek Pizza,L,20.5
+,,,,,,,the_greek_m,The Greek Pizza,M,16
+,,,,,,,the_greek_s,The Greek Pizza,S,12
+,,,,,,,the_greek_xl,The Greek Pizza,XL,25.5
+,,,,,,,the_greek_xxl,The Greek Pizza,XXL,35.95
+,,,,,,,veggie_veg_l,The Vegetables + Vegetables Pizza,L,20.25
+,,,,,,,veggie_veg_m,The Vegetables + Vegetables Pizza,M,16
+,,,,,,,veggie_veg_s,The Vegetables + Vegetables Pizza,S,12
